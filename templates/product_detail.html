@@ -1,0 +1,224 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG 1.5 Ton Split AC | Product Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand-logo" href="/" aria-label="Home"><img src="{% static 'images/logo.png' %}" alt="Company logo"></a>
+        <button class="menu-trigger" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i><span>MENU</span></button>
+        <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input type="search" placeholder="Search for products, brands and more" aria-label="Search products"></label>
+        <div class="header-actions">
+            <button type="button" aria-label="My account"><i class="fa-regular fa-user"></i></button>
+            <button class="cart-button" type="button" aria-label="Shopping cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge">2</span></button>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="#">Home</a><i class="fa-solid fa-chevron-right"></i><a href="#">Home Appliances</a><i class="fa-solid fa-chevron-right"></i><span>Air Conditioners</span></nav>
+
+    <main class="product-layout">
+        <section class="product-gallery" aria-label="Product images">
+            <div class="main-image"><img id="mainProductImage" src="{% static 'images/ac.png' %}" alt="LG inverter split air conditioner"></div>
+            <div class="thumbnail-row">
+                <button class="gallery-arrow" id="previousThumbnail" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="thumbnail-list">
+                    <button class="thumbnail is-active" type="button" data-image="{% static 'images/ac.png' %}" aria-label="View product image 1"><img src="{% static 'images/thumb1.png' %}" alt="Air conditioner front view"></button>
+                    <button class="thumbnail" type="button" data-image="{% static 'images/thumb2.png' %}" aria-label="View product image 2"><img src="{% static 'images/thumb2.png' %}" alt="Air conditioner angle view"></button>
+                    <button class="thumbnail" type="button" data-image="{% static 'images/thumb3.png' %}" aria-label="View product image 3"><img src="{% static 'images/thumb3.png' %}" alt="Air conditioner detail view"></button>
+                </div>
+                <button class="gallery-arrow" id="nextThumbnail" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="product-details" aria-label="Product information">
+            <div class="details-scroll">
+                <p class="eyebrow">LG</p>
+                <h1>LG 1.5 Ton 3 Star DUAL Inverter Split AC</h1>
+                <div class="tag-list"><span>2024 Model</span><span>Free Standard Installation</span><span>4.2 <i class="fa-solid fa-star"></i> (145)</span></div>
+
+                <div class="price-block"><div><p class="price">₹28,990</p><p class="inclusive">Inclusive of all taxes</p></div><p class="mrp">MRP <s>₹45,990</s></p><span class="discount-badge">37% OFF</span></div>
+                <label class="compare-control"><input type="checkbox"><span>Compare with similar products</span></label>
+
+                <div class="section-divider"></div>
+                <section><h2>Key features</h2><ul class="features"><li>1.5 Ton capacity, ideal for medium-sized rooms</li><li>Energy-efficient 3 Star inverter technology</li><li>HD filter with anti-virus protection</li><li>100% copper condenser with Ocean Black Protection</li><li>10-year compressor warranty for complete peace of mind</li></ul></section>
+
+                <div class="section-divider"></div>
+                <section><h2>Extra savings</h2><div class="offers">
+                    <article class="offer-card"><div class="offer-logo hdfc">HDFC</div><div><h3>Bank Offer</h3><p>Get 10% instant discount with HDFC Bank Credit Cards.</p><button type="button">View more <i class="fa-solid fa-arrow-right"></i></button></div></article>
+                    <article class="offer-card"><div class="offer-logo emi"><i class="fa-solid fa-calendar-check"></i></div><div><h3>No Cost EMI</h3><p>Easy monthly instalments starting from ₹2,416.</p><button type="button">View more <i class="fa-solid fa-arrow-right"></i></button></div></article>
+                    <article class="offer-card"><div class="offer-logo delivery"><i class="fa-solid fa-truck-fast"></i></div><div><h3>Free Delivery</h3><p>Free doorstep delivery within 2–3 business days.</p><button type="button">View more <i class="fa-solid fa-arrow-right"></i></button></div></article>
+                </div></section>
+
+                <div class="section-divider"></div>
+                <section class="protection"><h2>Zip Protection Plan</h2><p class="protection-copy">Protect your appliance against unexpected electrical and mechanical breakdowns after the manufacturer's warranty expires.</p>
+                    <div class="plan-list">
+                        <label class="plan"><input type="radio" name="protection" checked><span class="radio-mark"></span><span class="plan-name"><strong>1 Year</strong><small>Extended Protection Plan</small></span><span class="plan-price"><strong>₹1,499</strong><s>₹2,499</s></span></label>
+                        <label class="plan"><input type="radio" name="protection"><span class="radio-mark"></span><span class="plan-name"><strong>2 Years</strong><small>Extended Protection Plan</small></span><span class="plan-price"><strong>₹2,299</strong><s>₹3,999</s></span></label>
+                        <label class="plan"><input type="radio" name="protection"><span class="radio-mark"></span><span class="plan-name"><strong>3 Years</strong><small>Extended Protection Plan</small></span><span class="plan-price"><strong>₹2,999</strong><s>₹5,499</s></span></label>
+                    </div>
+                </section>
+                <div class="purchase-actions"><button class="buy-now" type="button">BUY NOW</button><button class="add-cart" type="button"><i class="fa-solid fa-bag-shopping"></i> ADD TO CART</button></div>
+            </div>
+        </section>
+    </main>
+
+    <section class="information-section specifications-section">
+        <div class="information-container">
+            <section class="product-accordion is-open">
+                <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="specifications-panel">
+                    <span>Specifications</span><i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="accordion-panel" id="specifications-panel">
+                    <div class="accordion-content">
+                        <h3 class="specification-heading">AIR CONDITIONER CATEGORY</h3>
+                        <div class="specification-grid">
+                            <div class="specification-item"><span>Air Conditioner Type</span><strong>Split</strong></div>
+                            <div class="specification-item"><span>Air Conditioner Capacity</span><strong>1.5 Ton</strong></div>
+                            <div class="specification-item"><span>Approximate Coverage Area (Sq.Ft)</span><strong>180 Sq.Ft.</strong></div>
+                            <div class="specification-item"><span>Approximate Coverage Area (Sq.M)</span><strong>16.7 Sq.m</strong></div>
+                            <div class="specification-item"><span>Installation Type</span><strong>Wall Mount</strong></div>
+                        </div>
+                        <h3 class="specification-heading manufacturer-heading">MANUFACTURER DETAILS</h3>
+                        <div class="specification-grid">
+                            <div class="specification-item"><span>Brand</span><strong>LG</strong></div>
+                            <div class="specification-item"><span>Model Series</span><strong>PS-Q19PNXE</strong></div>
+                            <div class="specification-item"><span>Model Number</span><strong>PS-Q19PNXE</strong></div>
+                        </div>
+                        <div class="specification-more"><button type="button">View More</button></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <section class="information-section overview-section">
+        <div class="information-container">
+            <section class="product-accordion is-open">
+                <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="overview-panel">
+                    <span>Overview</span><i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="accordion-panel" id="overview-panel">
+                    <div class="accordion-content">
+                        <h3 class="overview-heading">Why buy LG 1.5 Ton 3 Star Inverter Split AC</h3>
+                        <div class="overview-grid">
+                            <ul class="overview-points">
+                                <li>Dual Rotary Compressor enables long-lasting usage</li>
+                                <li>Anti Virus Filter helps in protecting from virus</li>
+                                <li>1.5 Ton Capacity gives perfect cooling experience</li>
+                                <li>1740 Watts cooling capacity power output</li>
+                                <li>R-32 Refrigerant ensures superior cooling</li>
+                            </ul>
+                            <p>Feel the chilled temperature inside your room when you buy LG 1.5 Ton 3 Star Inverter Split AC. The AC comes with an anti-virus filter which helps in filtering the dust and virus, offering fresh air intake which makes it more efficient. Having a 441 Airflow feature enables amazing cooling performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <section class="information-section product-showcase-section">
+        <div class="information-container">
+            <section class="product-accordion is-open">
+                <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="showcase-panel">
+                    <span>Product Showcase</span><i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="accordion-panel" id="showcase-panel">
+                    <div class="accordion-content showcase-content">
+                        <img src="{% static 'images/showcase.jpg' %}" alt="LG air conditioner lifestyle showcase" class="showcase-image">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <section class="information-section similar-products-section">
+        <div class="information-container">
+            <section class="product-accordion is-open">
+                <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="similar-products-panel">
+                    <span>Similar products</span><i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="accordion-panel" id="similar-products-panel">
+                    <div class="accordion-content similar-products-content">
+                        <div class="similar-carousel">
+                            <button class="similar-arrow previous" type="button" aria-label="Previous products"><i class="fa-solid fa-chevron-left"></i></button>
+                            <div class="similar-viewport">
+                                <div class="similar-track">
+                                    <article class="similar-card"><button class="wishlist-button" type="button" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button><img src="{% static 'images/product1.png' %}" alt="LG split air conditioner"><h3>LG 1.5 Ton 3 Star Inverter Split AC (5-in-1 Convertible, Copper)</h3><p>₹47,990.00</p></article>
+                                    <article class="similar-card"><button class="wishlist-button" type="button" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button><img src="{% static 'images/product1.png' %}" alt="LG split air conditioner"><h3>LG 1.5 Ton 3 Star Inverter Split AC (5-in-1 Convertible, Copper)</h3><p>₹47,990.00</p></article>
+                                    <article class="similar-card"><button class="wishlist-button" type="button" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button><img src="{% static 'images/product1.png' %}" alt="LG split air conditioner"><h3>LG 1.5 Ton 3 Star Inverter Split AC (5-in-1 Convertible, Copper)</h3><p>₹47,990.00</p></article>
+                                    <article class="similar-card"><button class="wishlist-button" type="button" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button><img src="{% static 'images/product1.png' %}" alt="LG split air conditioner"><h3>LG 1.5 Ton 3 Star Inverter Split AC (5-in-1 Convertible, Copper)</h3><p>₹47,990.00</p></article>
+                                    <article class="similar-card"><button class="wishlist-button" type="button" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button><img src="{% static 'images/product1.png' %}" alt="LG split air conditioner"><h3>LG 1.5 Ton 3 Star Inverter Split AC (5-in-1 Convertible, Copper)</h3><p>₹47,990.00</p></article>
+                                </div>
+                            </div>
+                            <button class="similar-arrow next" type="button" aria-label="Next products"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <section class="footer-column connect-column">
+                <h2>Connect with us</h2>
+                <form class="newsletter-form" action="#" onsubmit="return false;">
+                    <input type="email" placeholder="Enter Email ID" aria-label="Email address">
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </section>
+
+            <section class="footer-column stores-column">
+                <h2>Stores</h2>
+                <div class="stores-grid">
+                    <div class="store-list-column">
+                        <span>Adyar <b>|</b> 87512 00297</span>
+                        <span>Ambattur <b>|</b> 98450 07888</span>
+                        <span>Anna Nagar <b>|</b> 98400 54927</span>
+                        <span>Chrompet <b>|</b> 97855 53777</span>
+                        <span>Mount Road <b>|</b> 97812 06973</span>
+                        <span>Nolambur <b>|</b> 98431 93666</span>
+                    </div>
+                    <div class="store-list-column">
+                        <span>OMR <b>|</b> 98402 88651</span>
+                        <span>Porur <b>|</b> 97888 87938</span>
+                        <span>T Nagar <b>|</b> 98840 00257</span>
+                        <span>Valasaravakkam <b>|</b> 98451 30433</span>
+                        <span>Velachery <b>|</b> 98841 32910</span>
+                    </div>
+                </div>
+                <div class="customer-care"><h4>Customer Care</h4><p>78240 10000</p></div>
+            </section>
+
+            <section class="footer-column products-column">
+                <h2>Products</h2>
+                <div class="footer-list product-list">
+                    <span>Televisions</span><span>Gas Stove</span>
+                    <span>Air Conditioner</span><span>Rice Cookers</span>
+                    <span>Refrigerator</span><span>Blenders</span>
+                    <span>Washing Machine</span><span>Wet Grinders</span>
+                    <span>Air Cooler</span><span></span>
+                    <span>Mobile</span><span></span>
+                    <span>Home Theater</span><span></span>
+                    <span>Microwave Oven</span><span></span>
+                    <span>Juicer Mixer Grinders</span><span></span>
+                </div>
+            </section>
+        </div>
+    </footer>
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
